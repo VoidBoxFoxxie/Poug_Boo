@@ -1,0 +1,144 @@
+
+Criando Room da partida:
+
+
+
+
+Exportando os sprites para o GamerMaker - feito 
+Criar uma Room - feito 
+Colocar o cenario de fundo do Background - feito
+criando objeto olhos e rosto - feito 
+Colocar o olhos e rosto no fundo do Background - feito
+criar objetos das raquetes - feito
+incluir as raquetes no cenario - feito
+criar um objeto para a bola - feito
+incluir a bola no cenario  - feito
+
+----------------------------------------------------------------------------------
+
+Criando tela inicial do jogo:
+
+
+
+
+Criar uma Room - feito 
+
+Colocar o cenario de fundo do Background - feito
+
+Colocar o olhos e rosto no fundo do Background - feito
+
+incluir as raquetes no cenario - feito
+
+criar objetos do botoes "jogar e "modo"  - feito
+
+incluir botões no cenario  - feito
+
+----------------------------------------------------------------------------------
+
+
+Fazendo o Objeto Player ir para cime e para baixo :
+
+
+
+crie uma função "tecla para baixo - para cima" - feito
+
+crie uma função "tecla para baixo - para baixo" - feito
+
+Inclua o codigo "Vspeed" mas o valor desejado" - feito
+
+"valor 2 vai para baixo, valor -2 vai para cima" - feito
+
+crie uma função "tecla para cima - para cima"  - feito
+
+crie uma função "tecla para cima - para baixo"  - feito
+
+Essa função faz que quando voce solte a tecla envie outro comando  - feito 
+
+use o codigo Inclua o codigo "Vspeed" mas o valor 0" 
+para quando soltar a tecla, a raquete pare de se mover  - feito
+
+
+--------------------------------------------------------------------------------------
+
+
+Fazendo o Objeto Player dois ir para cime e para baixo :
+
+
+
+crie uma função "tecla para baixo - W" - feito
+
+crie uma função "tecla para baixo - S" - feito
+
+Inclua o codigo "Vspeed" mas o valor desejado" - feito
+
+"valor 2 vai para baixo, valor -2 vai para cima" - feito
+
+crie uma função "tecla para cima - W"  - feito
+
+crie uma função "tecla para cima - S"  - feito
+
+Essa função faz que quando voce solte a tecla envie outro comando  - feito 
+
+use o codigo Inclua o codigo "Vspeed" mas o valor 0" 
+para quando soltar a tecla, a raquete pare de se mover  - feito
+
+
+
+----------------------------------------------------------------------
+
+Criando colisões para as raquetes não sairem do cenario :
+
+
+Crie um sprite de colisão - feito
+Crie um Objeto de colisão - feito
+Faça uma instancia para suas colisões - feito
+inclua as colisoes no jogo nos locais desejados - feito
+Ative apção "solido" no objeto colisão - feito
+Crie uma função de "colisão" no objeto player, faça ele colidir com o obj_colisão - feito
+Crie uma função de "colisão" no objeto player_2, faça ele colidir com o obj_colisão - feito
+
+----------------------------------------------------------------------------------------------
+
+
+Criando bola interativa :
+
+criando movimento da bola - feito
+criar colisoes para bola permanecer no cenario  - feito
+criar colisoes com a raquetes - feito
+colocar barulho quando a bola bater nas colisoes  - feito
+
+------------------------------------------------------------------------------
+
+
+fazer Os Gols :
+
+
+crie um objeto gol - feito
+inclua no cenario  - feito
+faça que toda vez que a bola entre no gol ela volte para o ponto inicial dela - feito
+
+-----------------------------------------------------------------------------------
+
+criando pontuação :
+
+
+contabilizar os pontos - feito
+colocar eles no jogo - feito
+
+
+.................................................................................
+
+fazer Ia player 2  - feito
+
+
+
+Configurar botoes  - feito
+
+
+
+
+
+
+
+
+
